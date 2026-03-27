@@ -1,0 +1,15 @@
+[project]
+name = "fitsclc-python"
+version = "0.1.0"
+description = "Python port of the FitSCLC MATLAB fitting workflow"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "statsmodels",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
